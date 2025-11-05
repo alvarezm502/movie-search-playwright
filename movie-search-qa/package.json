@@ -1,0 +1,16 @@
+{
+  "name": "movie-search-qa",
+  "version": "1.0.0",
+  "description": "Playwright QA Automation for Movie Search Platform Challenge",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx playwright show-report",
+    "debug": "npx playwright test --debug",
+    "codegen": "npx playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^24.10.0",
+    "dotenv": "^16.4.0"
+  }
+}
